@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Freelance Profile</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0072ff, #00c6ff);
+            font-style: italic ;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        nav {
+            background: #222;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #dbc187;
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            padding: 8px 0;
+        }
+
+        .services-box {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .service {
+            flex: 1;
+            min-width: 200px;
+            background: #f7f7f7;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .service:hover {
+            background: #ff00aa;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 18px;
+            background: #0072ff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: #228d91;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Freelance Profile</h1>
+    <p>Web Developer | Designer | Student</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <div class="container">
+        <h2>About Me</h2>
+        <p>I build responsive and clean websites using HTML, CSS, and JavaScript.</p>
+        <a href="#contact" class="btn">Hire Me</a>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="container">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>C Programming</li>
+            <li>JavaScript</li>
+            <li>Problem Solving</li>
+        </ul>
+    </div>
+</section>
+
+<section id="services">
+    <div class="container">
+        <h2>Services</h2>
+        <div class="services-box">
+            <div class="service">
+                <h3>Website Design</h3>
+                <p>Modern UI design</p>
+            </div>
+
+            <div class="service">
+                <h3>Portfolio</h3>
+                <p>Personal websites</p>
+            </div>
+
+            <div class="service">
+                <h3>Web Development</h3>
+                <p>Responsive sites</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <h2>Contact</h2>
+        <p>Email: rushikarbahri@gamil.com</p>
+        <p>Phone: 9356038****</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Freelance Profile</p>
+</footer>
+
+</body>
+</html>
